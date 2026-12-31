@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "PUBLIC_API_MOCK=1 pnpm --filter @ether/web build",
+  "outputDirectory": "apps/web/dist",
+  "rewrites": [{ "source": "/app/:path*", "destination": "/app/index.html" }]
+}

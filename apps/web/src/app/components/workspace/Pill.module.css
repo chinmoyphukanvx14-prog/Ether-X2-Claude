@@ -1,0 +1,58 @@
+/* Pill-shaped control of the bottom bar (agent trigger, web toggle). Was .dropdown-pill. */
+.pill {
+  border: 1px solid var(--border-main);
+  background: var(--bg-surface);
+  border-radius: var(--radius-full);
+  padding: 7px 14px;
+  font-size: 13px;
+  color: var(--text-body);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pill:hover {
+  background: var(--bg-tag);
+}
+
+.pill svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Chevron inside a pill: 11px (was an inline style) */
+.pill svg.chevron {
+  width: 11px;
+  height: 11px;
+}
+
+.pill.active {
+  background: var(--bg-pill);
+  border-color: #D8CEBF;
+  font-weight: 600;
+}
+
+/* Status dot inside the web-access pill (was an inline-styled .badge-dot.green) */
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin-right: 2px;
+  flex-shrink: 0;
+  background: var(--accent-green);
+}
+
+.pill[aria-disabled='true'] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.pill[aria-disabled='true']:hover {
+  background: var(--bg-surface);
+}
+
+.pill.active[aria-disabled='true']:hover {
+  background: var(--bg-pill);
+}
